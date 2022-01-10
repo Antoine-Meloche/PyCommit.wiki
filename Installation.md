@@ -1,5 +1,3 @@
-# Installation
-
 Copyright (C) 2022 Antoine Meloche
 
 ## Table of Contents
