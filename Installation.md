@@ -1,4 +1,4 @@
-Copyright (C) 2022 Antoine Meloche
+# Installation
 
 ## Table of Contents
 * [Install from Release](#install-from-release)

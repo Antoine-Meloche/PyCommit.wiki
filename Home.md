@@ -1,6 +1,6 @@
-# Welcome to the PyCommit wiki!
+# PyCommit wiki
 
-Copyright (C) 2022 Antoine Meloche
+![Py Commit Logo](imgs/pycommit_logo.svg)
 
 ## Table of Contents
 * [Installation](https://github.com/Antoine-Meloche/PyCommit/wiki/Installation)
