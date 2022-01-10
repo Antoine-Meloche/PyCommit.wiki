@@ -27,10 +27,12 @@ dependencies:
 * git
 * Python (and pip)
 
-	```python -m pip install gitpython
-	git clone https://github.com/Antoine-Meloche/PyCommit
-	cd PyCommit
-	python setup.py install```
+```bash
+python -m pip install gitpython
+git clone https://github.com/Antoine-Meloche/PyCommit
+cd PyCommit
+python setup.py install
+```
 	
 ## Uninstall
 :warning: <span style="color:red">Not Implemented yet</span> :warning:
