@@ -1,6 +1,7 @@
 # PyCommit wiki
 
-![Py Commit Logo](imgs/pycommit_logo.svg)
+![Py Commit Logo](imgs/pycommit_logo.svg#gh-dark-mode-only)
+![Py Commit Logo](imgs/pycommit_logo_light.svg#gh-light-mode-only)
 
 ## Table of Contents
 * [Installation](https://github.com/Antoine-Meloche/PyCommit/wiki/Installation)
