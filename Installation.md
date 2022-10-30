@@ -13,15 +13,26 @@
     
 ### Linux
 
+#### Pip
+```
+python -m pip install gitpython PyCommit
+```
 
 ### Windows
 
+#### Pip
+```
+python -m pip install gitpython PyCommit
+```
 
 ### Mac
 
+#### Pip
+```
+python -m pip install gitpython PyCommit
+```
 
 ## Install from source
-:warning: <span style="color:red">Not Implemented yet</span> :warning:
 
 dependencies:
 * git
@@ -35,4 +46,8 @@ python setup.py install
 ```
 	
 ## Uninstall
-:warning: <span style="color:red">Not Implemented yet</span> :warning:
+
+#### Pip
+```
+python -m pip uninstall PyCommit
+```
